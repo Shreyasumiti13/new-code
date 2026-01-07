@@ -1,0 +1,31 @@
+import React from 'react';
+import Navbar from './Navbar';
+import Sidebar from './Sidebar';
+import { Outlet } from 'react-router-dom';
+
+const Layout = () => {
+  return (
+    <div className="flex h-screen bg-gray-50">
+
+      {/* Sidebar */}
+      <Sidebar />
+
+      {/* Right side */}
+      <div className="flex flex-col flex-1">
+
+        {/* Navbar */}
+        <div className="sticky top-0 z-50">
+          <Navbar />
+        </div>
+
+        {/* Page Content */}
+        <div className="flex-1 overflow-auto p-4">
+          <Outlet />
+        </div>
+
+      </div>
+    </div>
+  );
+};
+
+export default Layout;

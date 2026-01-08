@@ -48,9 +48,81 @@ export const QUERY_STATS = [
   },
 ];
 
+/* PENDING QUERIES */
+export const PENDING_QUERIES = [
+  {
+    id: "TKT-001",
+    name: "John Doe",
+    email: "john.doe@example.com",
+    status: "Pending",
+    waiting: "2 days",
+  },
+  {
+    id: "TKT-002",
+    name: "Jane Smith",
+    email: "jane.smith@example.com",
+    status: "Pending",
+    waiting: "1 day",
+  },
+  {
+    id: "TKT-003",
+    name: "Robert Johnson",
+    email: "robert.j@example.com",
+    status: "Pending",
+    waiting: "3 days",
+  },
+  {
+    id: "TKT-004",
+    name: "Emily Davis",
+    email: "emily.davis@example.com",
+    status: "Pending",
+    waiting: "5 hours",
+  },
+  {
+    id: "TKT-005",
+    name: "Michael Brown",
+    email: "michael.brown@example.com",
+    status: "Pending",
+    waiting: "1 day",
+  },
+];
 
-
-
-
-
+/* SOLVED QUERIES */
+export const SOLVED_QUERIES = [
+  {
+    id: "TKT-101",
+    name: "Sarah Wilson",
+    email: "sarah.wilson@example.com",
+    status: "Solved",
+    created: "2 days ago",
+  },
+  {
+    id: "TKT-102",
+    name: "David Lee",
+    email: "david.lee@example.com",
+    status: "Solved",
+    created: "1 week ago",
+  },
+  {
+    id: "TKT-103",
+    name: "Lisa Anderson",
+    email: "lisa.anderson@example.com",
+    status: "Solved",
+    created: "3 days ago",
+  },
+  {
+    id: "TKT-104",
+    name: "James Taylor",
+    email: "james.taylor@example.com",
+    status: "Solved",
+    created: "5 days ago",
+  },
+  {
+    id: "TKT-105",
+    name: "Maria Garcia",
+    email: "maria.garcia@example.com",
+    status: "Solved",
+    created: "1 day ago",
+  },
+];
 

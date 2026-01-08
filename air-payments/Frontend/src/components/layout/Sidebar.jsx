@@ -4,12 +4,13 @@ import {
   CheckCircle,
   Settings,
   User,
+  QrCode,
 } from "lucide-react";
+
 import { NavLink } from "react-router-dom";
 import logo from "../../assets/Logo.png";
 
 const Sidebar = () => {
-  // closed by default
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -18,7 +19,7 @@ const Sidebar = () => {
       transition-all duration-300 ease-in-out
       ${isOpen ? "w-64" : "w-20"}`}
     >
-      {/* LOGO (TOGGLE) */}
+      {/* LOGO */}
       <div
         className="flex justify-center mb-10 cursor-pointer"
         onClick={() => setIsOpen(!isOpen)}
@@ -27,8 +28,7 @@ const Sidebar = () => {
           src={logo}
           alt="Paydev Logo"
           className={`transition-all duration-300 object-contain
-            ${isOpen ? "w-40" : "w-12"}
-          `}
+            ${isOpen ? "w-40" : "w-12"}`}
         />
       </div>
 
@@ -38,6 +38,12 @@ const Sidebar = () => {
         <NavItem icon={CheckCircle} label="Payin" to="/solved-queries" isOpen={isOpen} />
         <NavItem icon={Settings} label="API Setting" to="/api-setting" isOpen={isOpen} />
         <NavItem icon={User} label="Profile" to="/profile" isOpen={isOpen} />
+        <NavItem icon={User} label="Transaction" to="/transactions" isOpen={isOpen} />
+        <NavItem icon={User} label="Settlement" to="/settlement-history" isOpen={isOpen} />
+
+        {/* ✅ NEW 2FA OPTION */}
+        <NavItem icon={QrCode} label="2FA" to="/2fa" isOpen={isOpen} />
+
       </nav>
     </aside>
   );
